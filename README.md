@@ -115,7 +115,7 @@ Add real screenshots or a short screen recording before submitting. Create a `sc
    ![Verification 2](screenshots/Verification2.png)
 
 ## Live Demo
-The site is deployed via GitHub Pages and can be viewed live here: [Link here]
+The site is deployed via GitHub Pages and can be viewed live here: https://antara36.github.io/CadenceLock-Lite-Keystroke-Rhythm-Authenticator/
 - Deploying Your Own Copy
 1. Fork or clone this repository.
 2. Go to Settings → Pages in your GitHub repository.
